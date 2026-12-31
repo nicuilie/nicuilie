@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="384" viewBox="0 0 1400 384" role="img" aria-labelledby="heading desc">
 <title id="heading">Ilie Nicu-Fabian</title>
-<desc id="desc">Cybersecurity, Digital Forensics and IT Support. A workstation connects through a network switch to a server.</desc>
+<desc id="desc">Cybersecurity, AI &amp; Automation and IT Support. A workstation connects through a network switch to a server.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2=".38"><stop stop-color="#081322"/><stop offset="1" stop-color="#102441"/></linearGradient>
 <linearGradient id="lid" x2=".85" y2=".4"><stop stop-color="#456997"/><stop offset="1" stop-color="#28466e"/></linearGradient>
@@ -56,6 +56,6 @@
 <text x="50" y="0" font-family="monospace" font-size="26" font-weight="bold" letter-spacing="2">nicuilie</text>
 </g>
 <text y="165" x="-2" font-size="82" font-weight="700" letter-spacing="-3.3" fill="#f1f7ff">Ilie Nicu-Fabian</text>
-<text x="3" y="235" fill="#bcd1ec" font-size="28" font-weight="400">Cybersecurity<tspan fill="#68f3d4">&#160;&#160;/&#160;&#160;</tspan>Digital Forensics<tspan fill="#68f3d4">&#160;&#160;/&#160;&#160;</tspan>IT Support</text>
+<text x="3" y="235" fill="#bcd1ec" font-size="28" font-weight="400">Cybersecurity<tspan fill="#68f3d4">&#160;&#160;/&#160;&#160;</tspan>AI &amp; Automation<tspan fill="#68f3d4">&#160;&#160;/&#160;&#160;</tspan>IT Support</text>
 </g>
 </g></svg>
