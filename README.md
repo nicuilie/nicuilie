@@ -8,20 +8,20 @@
   <a href="https://nicuilie.com/#badges-title">Courses &amp; certifications</a>
 </p>
 
-I’m **Nicu**, a computer science student working in **IT support**. I build Windows diagnostic tools and automate recurring support checks.
+I’m **Nicu**. I work in IT support and study computer science. Give me a task that involves copying information between three apps every morning and I’ll probably spend the afternoon automating it.
 
-My main interest is **cybersecurity**. I follow actively exploited vulnerabilities and use open sources to put threat reports in context. I’m also exploring how **AI** can help sort through alerts while keeping the original evidence easy to check.
+I use **AI and automation** to connect apps, pull key details from documents and turn scattered updates into reports. I’m also drawn to the investigative side of **cybersecurity**, especially OSINT and threat intelligence.
 
 ### Three cases to explore
 
 <details>
-<summary><strong>01 &nbsp; AI &amp; automation</strong> &nbsp;·&nbsp; Five alerts, one vulnerability?</summary>
+<summary><strong>01 &nbsp; AI &amp; automation</strong> &nbsp;·&nbsp; Can a weekly report write itself?</summary>
 
-Five advisories land in the inbox. Three mention the same CVE, but each covers a different product version.
+Project updates arrive in emails, meeting notes and a shared spreadsheet. Every Friday, someone has to work out what changed, what’s blocked and who’s doing what next.
 
-I’d use **n8n** to group the advisories by CVE and keep the affected versions and source links together. Then I’d ask an AI model to summarize what changed between them.
+I’d use **n8n** to collect the updates and match them to projects. An AI model could then draft a short summary for each project, with links back to the original notes.
 
-Before acting, I’d compare the summary with the vendor’s advisory and the installed version. If the sources disagree, the workflow should flag the discrepancy for review.
+If a meeting note says “done” but the spreadsheet still says “in progress,” I’d flag the mismatch for review. That’s the part I’d want a person to spend time on.
 
 </details>
 
