@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/network-mobile.svg">
-  <img src="./assets/network.svg" width="100%" alt="Ilie Nicu-Fabian — IT support, networking and cybersecurity. A workstation connected through a switch to a server.">
+  <img src="./assets/network.svg" width="100%" alt="Ilie Nicu-Fabian — Cybersecurity, Digital Forensics and IT Support.">
 </picture>
 
 <p align="center">
@@ -8,40 +8,28 @@
   <a href="https://nicuilie.com/#badges-title">Courses &amp; certifications</a>
 </p>
 
-I’m **Nicu**, an IT specialist and computer science student. I build Windows diagnostic tools, automate recurring support checks and track vulnerabilities being exploited in the wild.
+I’m **Nicu**, a computer science student working in IT support. My main interests are **cybersecurity** and **digital forensics**. I like piecing together what happened on a Windows system from the traces it leaves behind.
 
-My first question when something breaks is usually **“What changed since it last worked?”**
+I build diagnostic tools for Windows and automate routine checks. On the security side, I follow vulnerabilities being exploited in the wild and use open sources to put threat reports in context.
 
-### What would you check first?
-
-Two troubleshooting puzzles. Pick your next check, then open a case to compare it with mine.
+### What can the evidence tell us?
 
 <details>
-<summary><strong>01 &nbsp; A gigabit connection tops out at 94 Mbps</strong></summary>
+<summary><strong>01 &nbsp; Digital forensics</strong> &nbsp;·&nbsp; Was the file ever opened?</summary>
 
-The same laptop gets 460 Mbps over Wi-Fi. On Ethernet, every speed test lands just under 100 Mbps.
+A browser records a download at 09:14. The user remembers seeing the file but can’t recall opening it.
 
-I’d check the speed the network adapter negotiated with the switch.
+I’d start a timeline with the download, then look for a matching entry in the application’s recent files and a Windows shortcut pointing to the same path. I’d check the time zone on each source before comparing timestamps.
 
-```powershell
-Get-NetAdapter | Select-Object Name, Status, LinkSpeed
-```
-
-If Ethernet shows **100 Mbps**, that explains the ceiling. I’d swap in a known-good cable and check the link speed again. If it’s still 100 Mbps, I’d try a different gigabit port. Changing one thing at a time tells me which change helped.
+A download record alone tells me very little about what happened next. Even evidence that an application opened the file leaves a separate question about who initiated it.
 
 </details>
 
 <details>
-<summary><strong>02 &nbsp; A printer works for everyone except one laptop</strong></summary>
+<summary><strong>02 &nbsp; Cybersecurity</strong> &nbsp;·&nbsp; Two sign-ins, two countries, ten minutes apart</summary>
 
-A colleague just printed a page. On my laptop, the job sits in the queue. Both computers show the same printer name.
+I’d compare device IDs, authentication methods and session history, then check which networks the sign-ins came from. A VPN or a mobile network can change where an IP address appears to be located.
 
-I’d compare where the two queues send their jobs.
-
-```powershell
-Get-Printer | Select-Object Name, DriverName, PortName
-```
-
-Two queues can have the same display name and point to different destinations. For a direct TCP/IP printer, I’d compare the configured addresses. For a shared printer, I’d compare the server and share names. If they match, I’d check the local queue for paused or stalled jobs.
+The detail I’d look for next is what the account did after the second sign-in. A new forwarding rule or an unexpected change to recovery settings would give me a concrete event to investigate.
 
 </details>
