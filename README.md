@@ -10,7 +10,9 @@
 
 I’m **Nicu**. I work in IT support and study computer science. Give me a task that involves copying information between three apps every morning and I’ll probably spend the afternoon automating it.
 
-I use **AI and automation** to connect apps, pull key details from documents and turn scattered updates into reports. I’m also drawn to the investigative side of **cybersecurity**, especially OSINT and threat intelligence.
+I write **Python** scripts to process data and work with APIs, use **PowerShell** to automate Windows tasks, and connect apps with **n8n**. I use **AI** to pull key details from documents and turn scattered updates into reports.
+
+In **cybersecurity**, I’m drawn to the investigative side of OSINT and threat intelligence.
 
 ### Three cases to explore
 
@@ -19,7 +21,7 @@ I use **AI and automation** to connect apps, pull key details from documents and
 
 Project updates arrive in emails, meeting notes and a shared spreadsheet. Every Friday, someone has to work out what changed, what’s blocked and who’s doing what next.
 
-I’d use **n8n** to collect the updates and match them to projects. An AI model could then draft a short summary for each project, with links back to the original notes.
+I’d schedule the workflow in **n8n** and use **PowerShell** to collect the latest exports from a shared Windows folder. A **Python** script would match updates to project IDs, remove duplicates and flag conflicting dates. An **AI** model could then draft a short summary for each project with links to the original notes.
 
 If a meeting note says “done” but the spreadsheet still says “in progress,” I’d flag the mismatch for review. That’s the part I’d want a person to spend time on.
 
