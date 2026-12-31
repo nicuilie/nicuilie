@@ -10,9 +10,7 @@
 
 I’m **Nicu**. I work in IT support and study computer science. Give me a task that involves copying information between three apps every morning and I’ll probably spend the afternoon automating it.
 
-I write **Python** scripts to process data and work with APIs, use **PowerShell** to automate Windows tasks, and connect apps with **n8n**. I use **AI** to pull key details from documents and turn scattered updates into reports.
-
-In **cybersecurity**, I’m drawn to the investigative side of OSINT and threat intelligence.
+I use **AI and automation** to connect apps, pull key details from documents and turn scattered updates into reports. I’m also drawn to the investigative side of **cybersecurity**, especially OSINT and threat intelligence.
 
 ### Three cases to explore
 
