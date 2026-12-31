@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/network-mobile.svg">
-  <img src="./assets/network.svg" width="100%" alt="Ilie Nicu-Fabian — Cybersecurity, AI &amp; Automation and IT Support.">
+  <source media="(max-width: 600px)" srcset="./assets/profile-mobile-d2fea26f.svg">
+  <img src="./assets/profile-desktop-c985fe71.svg" width="100%" alt="Ilie Nicu-Fabian — Cybersecurity, AI &amp; Automation and IT Support.">
 </picture>
 
 <p align="center">
