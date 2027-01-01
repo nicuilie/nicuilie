@@ -12,6 +12,12 @@ I’m **Nicu**. I work in IT support and study computer science. Give me a task 
 
 I use **AI and automation** to connect apps, pull key details from documents and turn scattered updates into reports. I’m also drawn to the investigative side of **cybersecurity**, especially OSINT and threat intelligence.
 
+### Open source
+
+**[Cowrie](https://github.com/cowrie/cowrie) · SSH and Telnet honeypot** &nbsp; · &nbsp; [PR #40971 · Merged](https://github.com/cowrie/cowrie/pull/40971)
+
+In Cowrie’s emulated shell, `which readlink` found the command, but running it returned “No such file or directory.” I implemented `readlink` in Python and added tests for symbolic links, missing paths and loops. Scripts can now use `readlink -f` to resolve paths inside the honeypot.
+
 ### Three cases to explore
 
 <details>
