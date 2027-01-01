@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://nicuilie.com/"><strong>nicuilie.com</strong></a> &nbsp; · &nbsp;
+  <a href="https://nicuilie.com/"><img src="./assets/website-nicuilie.svg" width="218" height="28" alt="Website: nicuilie.com"></a><br>
   <a href="https://nicuilie.com/#badges-title">Courses &amp; certifications</a>
 </p>
 
