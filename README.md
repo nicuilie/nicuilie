@@ -8,6 +8,17 @@
   <a href="https://nicuilie.com/#badges-title">Courses &amp; certifications</a>
 </p>
 
+<p align="center">
+  <a href="https://www.credly.com/badges/8759bcbf-40cb-4e65-af8f-56b943900203/public_url"><img src="./assets/badges/cybersecurity.webp" width="68" height="68" alt="Cisco — Introduction to Cybersecurity" title="Cisco — Introduction to Cybersecurity"></a>
+  <a href="https://www.credly.com/badges/49629be7-f8a4-4d9e-bb48-833a10bd38c3/public_url"><img src="./assets/badges/lead-auditor.webp" width="68" height="68" alt="Mastermind Assurance — ISO/IEC 27001:2022 Lead Auditor" title="Mastermind Assurance — ISO/IEC 27001:2022 Lead Auditor"></a>
+  <a href="https://www.credly.com/badges/8826be89-9814-4f87-9b37-679fb4a3cfab/public_url"><img src="./assets/badges/nse-1.webp" width="68" height="68" alt="Fortinet — Introduction to the Threat Landscape 3.0" title="Fortinet — Introduction to the Threat Landscape 3.0"></a>
+  <a href="https://www.credly.com/badges/f40917c9-2010-4a01-8b64-f4104f055e1f/public_url"><img src="./assets/badges/hardware.webp" width="68" height="68" alt="Cisco — Computer Hardware Basics" title="Cisco — Computer Hardware Basics"></a>
+  <a href="https://www.credly.com/badges/d925ecf1-ddc7-4e38-bcf9-43ddadf52b6a/public_url"><img src="./assets/badges/lfc108.webp" width="68" height="68" alt="The Linux Foundation — LFC108: Cybersecurity Essentials" title="The Linux Foundation — LFC108: Cybersecurity Essentials"></a>
+  <a href="https://www.credly.com/badges/929c7e40-444f-4807-92a3-fa4fc29f61cc/public_url"><img src="./assets/badges/network-technician.webp" width="68" height="68" alt="Cisco — Network Technician Career Path" title="Cisco — Network Technician Career Path"></a>
+  <a href="https://www.credly.com/badges/155f423d-ee72-4b1b-bca2-c1b3864e2ea9/public_url"><img src="./assets/badges/iot.webp" width="68" height="68" alt="Cisco — Introduction to IoT" title="Cisco — Introduction to IoT"></a>
+  <a href="https://www.credly.com/badges/16caf981-0b59-41fa-95ad-172a24cff5e2/public_url"><img src="./assets/badges/learn-a-thon.webp" width="68" height="68" alt="Cisco — Networking Academy Learn-A-Thon 2026" title="Cisco — Networking Academy Learn-A-Thon 2026"></a>
+</p>
+
 I’m **Nicu**. I work in IT support and study computer science. Give me a task that involves copying information between three apps every morning and I’ll probably spend the afternoon automating it.
 
 I use **AI and automation** to connect apps, pull key details from documents and turn scattered updates into reports. I’m also drawn to the investigative side of **cybersecurity**, especially OSINT and threat intelligence.
