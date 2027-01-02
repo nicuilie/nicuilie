@@ -25,6 +25,10 @@ I use **AI and automation** to connect apps, pull key details from documents and
 
 ### Open source
 
+**[CISO Assistant](https://github.com/intuitem/ciso-assistant-community) · Romanian NIS2 framework** &nbsp; · &nbsp; [PR #5825 · Approved](https://github.com/intuitem/ciso-assistant-community/pull/5825)
+
+I built a self-assessment library for Romania’s **218 NIS2 controls** across three assurance levels. I wrote a Python script to generate the library from a workbook and added rules for scoring and exclusions. One case I wanted to catch was an organization meeting its overall target while falling short on a key control.
+
 **[Cowrie](https://github.com/cowrie/cowrie) · SSH and Telnet honeypot** &nbsp; · &nbsp; [PR #40971 · Merged](https://github.com/cowrie/cowrie/pull/40971)
 
 In Cowrie’s emulated shell, `which readlink` found the command, but running it returned “No such file or directory.” I implemented `readlink` in Python and added tests for symbolic links, missing paths and loops. Scripts can now use `readlink -f` to resolve paths inside the honeypot.
